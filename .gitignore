@@ -1,0 +1,29 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Backup files
+*.bak
+*.backup
+
+# Logs (but keep STATUS.log files)
+# *.log files are important for loglog format, so we don't ignore them
+
+# Temporary files
+/tmp/
+*.tmp
+
+# Local configuration
+.env
+.env.local
+
+# Build outputs (if any)
+build/
+dist/

@@ -1,0 +1,46 @@
+- Public Projects Overview
+    - Last Updated: 2026-01-13 22:46
+    - Total Projects with STATUS.log: 4
+    - Active Development: 2
+    - Production/Maintenance: 2
+    - Template Projects: 1
+
+- Active Development
+    - cantstop-game
+        - Stage: 🔵 Beta Release
+        - Mode: 🤖 Claude Code
+        - Last Updated: 2024-12-13
+        - Next: Mobile responsive demo-ready version
+
+    - stock_research
+        - Stage: 🟡 Minimum Viable Product (MVP)
+        - Mode: 🤖 Claude Code
+        - Last Updated: 2024-12-16
+        - Next: Build Phase 1 automated data collection scripts
+
+- Production / Maintenance
+    - local_llm_handler
+        - Stage: 🟢 Production Ready
+        - Mode: 🤖 Claude Code
+        - Last Updated: 2024-09-19
+        - Next: HuggingFace integration (nice-to-have enhancement)
+
+    - photoblog
+        - Stage: 🟢 Production Ready
+        - Mode: 🔀 Hybrid
+        - Last Updated: 2025-06-09
+        - Next: Add new photos as needed (maintenance mode)
+
+- Template & Reference
+    - claude_code_project_template
+        - Stage: ⚫ Template
+        - Mode: 👤 Manual
+        - Status: Enhanced with STATUS.log and stage definitions
+
+- Notes
+    - This file is auto-generated from individual project STATUS.log files
+    - Add STATUS.log to projects as you work on them
+    - Projects without STATUS.log will not appear here
+    - Convert to markdown: loglog PROJECT_STATUS.log > PROJECT_STATUS.md
+    - Stage emojis: 🔴 POC | 🟡 MVP | 🔵 Beta | 🟢 Production | ⚫ Maintenance
+    - Mode emojis: 🤖 Claude Code | 👤 Manual | 🔀 Hybrid
